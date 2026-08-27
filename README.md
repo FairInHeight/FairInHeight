@@ -8,3 +8,10 @@
 
 My programming language:  
 [C Prime](https://github.com/FairInHeight/C-Prime)
+
+C Projects:  
+[Cfmt](https://github.com/FairInHeight/Cfmt)  
+[Cal-C-U-lator](https://github.com/FairInHeight/Cal-C-U-lator)
+
+My Game Prototype:  
+[Galiko](https://github.com/FairInHeight/Galiko)

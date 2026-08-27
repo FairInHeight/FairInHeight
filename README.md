@@ -7,4 +7,4 @@
 - 🐷 Discord Specialist
 
 My programming language:  
-[C Prime (C')](https://github.com/FairInHeight/C-Prime)
+[C Prime](https://github.com/FairInHeight/C-Prime)
